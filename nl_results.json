@@ -1,7 +1,38 @@
 {
  "source": "Nederlandse Loterij (official API)",
- "updated": "2026-12-12T02:18:34Z",
+ "updated": "2026-12-13T06:51:11Z",
  "lotto": [
+  {
+   "date": "2026-12-12",
+   "draw": 1,
+   "superZaterdag": false,
+   "numbers": [
+    15,
+    30,
+    36,
+    37,
+    39,
+    41
+   ],
+   "bonus": [
+    14
+   ],
+   "jackpot": 1600000.0,
+   "jackpotWon": false,
+   "xl": {
+    "numbers": [
+     6,
+     7,
+     8,
+     14,
+     32,
+     43
+    ],
+    "bonus": [
+     24
+    ]
+   }
+  },
   {
    "date": "2026-12-05",
    "draw": 1,
@@ -900,42 +931,11 @@
      34
     ]
    }
-  },
-  {
-   "date": "2026-06-27",
-   "draw": 1,
-   "superZaterdag": true,
-   "numbers": [
-    14,
-    24,
-    36,
-    37,
-    38,
-    44
-   ],
-   "bonus": [
-    9
-   ],
-   "jackpot": 1300000.0,
-   "jackpotWon": false,
-   "xl": {
-    "numbers": [
-     14,
-     17,
-     19,
-     24,
-     26,
-     32
-    ],
-    "bonus": [
-     31
-    ]
-   }
   }
  ],
  "next": {
-  "date": "2026-12-12",
-  "salesClose": "2026-12-12T17:58:00+01:00",
-  "estimatedPrize": 1600000.0
+  "date": "2026-12-19",
+  "salesClose": "2026-12-19T17:58:00+01:00",
+  "estimatedPrize": 1700000.0
  }
 }
